@@ -98,4 +98,6 @@ sudo env CHECK_ONLY=1 ./update.sh
 Продукт коммерческий. Здесь публикуются только собранные файлы для установки
 и обновления.
 
-Условия использования: <https://tribly.ru/offer>
+Сайт: <https://tribly.ru/>
+
+Условия использования: <https://tribly.ru/offer.html>
